@@ -1,0 +1,73 @@
+<h2 class="mb-4"> Employee  List </h2>
+
+<a href="/" class="btn btn-primary mb-3"> New employee </a>
+
+<!-- Search Form -->
+
+<form action="/search" method="GET" class="mb-3">
+    <div class="input-group">
+        <input type="text"  class="form-control" name="keyword"  placeholder="Search by Employee Name" >
+        <button class="btn btn-success" type="submit">   Search  </button>
+    </div>
+</form>
+<!-- End of Search Form -->
+
+<table class="table table-bordered table-hover">
+
+<thead class="table-dark">
+
+<tr>
+
+<th>ID</th>
+
+<th>Name</th>
+
+<th>Email</th>
+
+<th>joiningdate</th>
+<th>Designation</th>
+
+
+<th>Salary</th>
+
+<th>Address</th>
+<th>Action</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+{{#each employees}}
+
+<tr>
+
+<td>{{id}}</td>
+
+<td>{{name}}</td>
+
+<td>{{email}}</td>
+
+<td>{{joiningdate}}</td>
+
+<td>{{designation}}</td>
+
+<td>{{salary}}</td>
+<td>{{address}}</td>
+
+<td>
+
+<a href="/edit/{{id}}" class="btn btn-warning btn-sm"> Edit </a>
+
+<a href="/delete/{{id}}" class="btn btn-danger btn-sm"> Delete </a>
+
+</td>
+
+</tr>
+
+{{/each}}
+
+</tbody>
+
+</table>

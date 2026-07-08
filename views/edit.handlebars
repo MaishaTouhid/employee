@@ -1,0 +1,41 @@
+<div class="card shadow p-4">
+
+<h2 class="text-center mb-4">New Employee Add </h2>
+
+<form action="/update/{{employees.id}}" method="POST">
+
+<div class="mb-3">
+<label>Name</label>
+<input type="text" name="name" class="form-control" value="{{employees.name}}" required>
+</div>
+
+<div class="mb-3">
+<label>Email</label>
+<input type="email" name="email" class="form-control" value="{{employees.email}}" required>
+</div>
+
+<div class="mb-3">
+<label>joiningdate</label>
+<input type="date" name="joiningdate" class="form-control" value="{{employees.joiningdate}}" required>
+</div>
+
+<div class="mb-3">
+<label>designation</label>
+<input type="text" name="designation" class="form-control" value="{{employees.designation}}" required> 
+</div>
+
+<div class="mb-3">
+<label> salary</label>
+<input type="number" name="salary" class="form-control" value="{{employees.salary}}" required>
+</div>
+
+<div class="mb-3">
+<label> address</label>
+<input type="text" name="address" class="form-control" value="{{employees.address}}" required> 
+</div>
+
+<button class="btn btn-success w-100"> Update info of emp </button>
+
+</form>
+
+</div>
